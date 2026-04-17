@@ -1,0 +1,8 @@
+p{font-weight: bold; font-size: 30px;}
+
+#top{text-decoration: underline;}
+
+.emphasizeText{font-style: italic; color: red;}
+
+body{background-color: rgb(234, 202, 161); font-family: 'Times New Roman', Times, serif; text-align: center; border: 5px solid black; margin: 20px; padding: 50px;}
+
